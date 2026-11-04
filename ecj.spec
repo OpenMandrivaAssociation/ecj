@@ -11,7 +11,7 @@ Source0:	https://github.com/eclipse-jdt/eclipse.jdt.core/archive/refs/tags/R4_41
 Source1:	ecj.1
 
 BuildArch:	noarch
-BuildRequires:	java-devel
+BuildRequires:	java-current-devel
 BuildRequires:	ant
 BuildRequires:	sysjar
 
