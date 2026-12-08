@@ -1,7 +1,7 @@
 Name:		ecj
 Epoch:		2
 Version:	3.46.100
-Release:	1
+Release:	2
 Summary:	Eclipse Compiler for Java
 Group:		Development/Java
 License:	EPL-2.0
